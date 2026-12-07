@@ -121,7 +121,7 @@ tags:
 > - 1× Unchained Soul of Rage
 > - 1× Unchained Soul Rage Abominator
 
-## ⚔️ Combo 1 · Shma one-card (pure Unchained)
+## ⚔️ Combo 1 · Shma one-card into Desirae (Fiendsmith)
 
 `🥇 Going first` · `Advanced` · `TCG` · `✍️ Recorded in Helios · ✅ Tested`
 
