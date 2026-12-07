@@ -6,7 +6,7 @@ video: "https://www.youtube.com/watch?v=szWmBJ6QqNk"
 video_title: "Unchained | Complete Intro Guide (Post MAMS) | Card Overview and Combos | How to Handtrap"
 channel: "PhantomsYGO"
 duration: 42
-transcribed: 2026-12-07T04:27
+transcribed: 2026-12-07T04:38
 model: "S1-Voice (Cloud) + Sonnet 5.5"
 tags:
   - yugioh
@@ -156,12 +156,13 @@ tags:
 | **22** | ![Fiendsmith's Sequence\|56](../cards/49867899.jpg) | 🟣 **Special Summon "Fiendsmith's Sequence"** | 👉 Select "Lacrima the Crimson Tears"<br>![Lacrima the Crimson Tears\|38](../cards/28803166.jpg)<br>👉 Select "Fiendsmith Engraver"<br>![Fiendsmith Engraver\|38](../cards/60764609.jpg) |
 | **23** | ![Fiendsmith's Sequence\|56](../cards/49867899.jpg) | 🔵 **Activate "Fiendsmith's Sequence" · Fusion Summon 1 Fiend Fusion Monster** | 👉 Select "Fiendsmith's Desirae"<br>![Fiendsmith's Desirae\|38](../cards/82135803.jpg)<br>👉 Select "Fiendsmith's Requiem"<br>![Fiendsmith's Requiem\|38](../cards/2463794.jpg)<br>👉 Select "Lacrima the Crimson Tears"<br>![Lacrima the Crimson Tears\|38](../cards/28803166.jpg)<br>👉 Select "Fiendsmith Engraver"<br>![Fiendsmith Engraver\|38](../cards/60764609.jpg) |
 | **24** | ![Fiendsmith's Sequence\|56](../cards/49867899.jpg) | 🔵 **Activate "Fiendsmith's Sequence" · Equip this card to 1 non-Link LIGHT Fiend you control** | 👉 Select "Fiendsmith's Desirae"<br>![Fiendsmith's Desirae\|38](../cards/82135803.jpg) |
-| **25** | ⏭️ | ⏭️ **End Phase** | ⚡ Use the effect of "Unchained Enma Lord Yama": Yes<br>👉 Select "Unchained Twins - Rakea"<br>![Unchained Twins - Rakea\|38](../cards/53624265.jpg)<br>👉 Select "Unchained Soul of Rage"<br>![Unchained Soul of Rage\|38](../cards/67680512.jpg) |
+| **25** | ⏭️ | ⏭️ **End Phase** |  |
+| **26** | ![Unchained Enma Lord Yama\|56](../cards/94014327.jpg) | 🔵 **Activate "Unchained Enma Lord Yama" · Special Summon up to 2 Fiend monsters from your GY** | 👉 Select "Unchained Twins - Rakea", "Unchained Soul of Rage"<br>![Unchained Twins - Rakea\|38](../cards/53624265.jpg) ![Unchained Soul of Rage\|38](../cards/67680512.jpg) |
 
-> [!board] End board · 4
-> ![Fiendsmith's Desirae|78](../cards/82135803.jpg) ![Unchained Enma Lord Yama|78](../cards/94014327.jpg) ![Fiendsmith's Sequence|78](../cards/49867899.jpg) ![Escape of the Unchained|78](../cards/53417695.jpg)
+> [!board] End board · 6
+> ![Fiendsmith's Desirae|78](../cards/82135803.jpg) ![Unchained Soul of Rage|78](../cards/67680512.jpg) ![Unchained Enma Lord Yama|78](../cards/94014327.jpg) ![Fiendsmith's Sequence|78](../cards/49867899.jpg) ![Unchained Twins - Rakea|78](../cards/53624265.jpg) ![Escape of the Unchained|78](../cards/53417695.jpg)
 >
-> **Fiendsmith's Desirae** · **Unchained Enma Lord Yama** · **Fiendsmith's Sequence** · **Escape of the Unchained**
+> **Fiendsmith's Desirae** · **Unchained Soul of Rage** · **Unchained Enma Lord Yama** · **Fiendsmith's Sequence** · **Unchained Twins - Rakea** · **Escape of the Unchained**
 
 > [!warning] Notes
 > Optimal: set Reincarnation with Sharvara instead, search Prison, then the trap. Skull Meister is the only hand trap that matters on the Yama chain. Vs Imperm on Rage: Escape pops Rage, Yama in GY banishes to revive it. Very weak to Mulcharmy Fuwalos.
