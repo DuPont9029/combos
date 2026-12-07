@@ -223,10 +223,10 @@
         {
           "t": "cards",
           "codes": [
-            41165831
+            95136979
           ],
           "deck": [
-            41165831
+            95136979
           ]
         },
         {
@@ -251,7 +251,7 @@
       "details": [
         {
           "t": "pick",
-          "code": 41165831
+          "code": 95136979
         },
         {
           "t": "pick",
@@ -303,8 +303,31 @@
     {
       "kind": "activate",
       "code": 26236560,
-      "desc": "27511027138561",
+      "desc": "27511027138561"
+    },
+    {
+      "kind": "activate",
+      "code": 95136979,
+      "desc": "99758352891905",
       "details": [
+        {
+          "t": "option",
+          "desc": "99758352891907"
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 2
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 1
+        },
         {
           "t": "cards",
           "codes": [
@@ -419,26 +442,19 @@
         },
         {
           "t": "yesno",
-          "yes": true
-        },
+          "yes": false
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 41165831,
+      "desc": "43165502406656",
+      "details": [
         {
           "t": "cards",
           "codes": [
             31588572
-          ]
-        },
-        {
-          "t": "yesno",
-          "yes": true,
-          "code": 31588572
-        },
-        {
-          "t": "cards",
-          "codes": [
-            41165831
-          ],
-          "deck": [
-            41165831
           ]
         },
         {
@@ -448,6 +464,34 @@
               "mine": true,
               "loc": "m",
               "seq": 1
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 1
+        },
+        {
+          "t": "yesno",
+          "yes": true,
+          "code": 31588572
+        },
+        {
+          "t": "cards",
+          "codes": [
+            31531914
+          ],
+          "deck": [
+            31531914
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 3
             }
           ]
         },
@@ -482,6 +526,247 @@
       ]
     },
     {
+      "kind": "spsummon",
+      "code": 46772449,
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            31531914
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
+            95136979
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 2
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 1
+        }
+      ]
+    },
+    {
+      "kind": "spsummon",
+      "code": 2463794,
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            46772449
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 2463794,
+      "desc": "2583475257344",
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            28803166
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 1
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 1
+        },
+        {
+          "t": "yesno",
+          "yes": true,
+          "code": 28803166
+        },
+        {
+          "t": "cards",
+          "codes": [
+            60764609
+          ],
+          "deck": [
+            60764609
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 2463794,
+      "desc": "2583475257345",
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            28803166
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "s",
+              "seq": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 60764609,
+      "desc": "63716310646786",
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            46772449
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 2
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 4
+        }
+      ]
+    },
+    {
+      "kind": "spsummon",
+      "code": 49867899,
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            28803166
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
+            60764609
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 49867899,
+      "desc": "52290282061824",
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            82135803
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
+            2463794
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
+            28803166
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
+            60764609
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "m",
+              "seq": 0
+            }
+          ]
+        },
+        {
+          "t": "pos",
+          "pos": 1
+        }
+      ]
+    },
+    {
+      "kind": "activate",
+      "code": 49867899,
+      "desc": "52290282061825",
+      "details": [
+        {
+          "t": "cards",
+          "codes": [
+            82135803
+          ]
+        },
+        {
+          "t": "zone",
+          "places": [
+            {
+              "mine": true,
+              "loc": "s",
+              "seq": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "kind": "endphase",
       "code": 0,
       "details": [
@@ -493,7 +778,12 @@
         {
           "t": "cards",
           "codes": [
-            53624265,
+            53624265
+          ]
+        },
+        {
+          "t": "cards",
+          "codes": [
             67680512
           ]
         },
@@ -562,7 +852,8 @@
       14558127,
       10045474,
       10045474,
-      10045474
+      10045474,
+      28803166
     ],
     "extra": [
       24269961,
@@ -589,10 +880,10 @@
     "Unchained"
   ],
   "endBoard": [
-    53624265,
-    67680512,
+    82135803,
     94014327,
+    49867899,
     53417695
   ],
-  "endHand": 1
+  "endHand": 0
 }
